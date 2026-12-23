@@ -209,4 +209,4 @@ This repository serves as the official landing page for CyberLink PhotoDirector.
 **Get the most recent version of CyberLink PhotoDirector today!**
 
 ---
-**Last updated:** 2026-12-23 06:58:50 UTC
+**Last updated:** 2026-12-23 14:47:30 UTC
